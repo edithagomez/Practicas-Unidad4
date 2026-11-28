@@ -8,11 +8,11 @@
 ---
 ## Estructura del Repositorio
 
-* 📁 **[01-Deteccion-USB/](./01-Deteccion-USB/)**
-  * 📄 [deteccion_usb.asm](./01-Deteccion-USB/deteccion_usb.asm)
-* 📁 **[02-Mover-Cursor-Color/](./02-Mover-Cursor-Color/)**
-  * 📄 [cursor_color.asm](./02-Mover-Cursor-Color/cursor_color.asm)
-* 📁 **[03-Programacion-Hibrida/](./03-Programacion-Hibrida/)**
-  * 📄 [operaciones.asm](./03-Programacion-Hibrida/operaciones.asm)
-  * 📄 [min.c](./03-Programacion-Hibrida/min.c)
-* 📝 [README.md](./README.md)
+* **[01 - Cursor y color](./01%20-%20Cursor%20y%20color/01%20-%20Cursor%20y%20color/)**
+  *  [main.asm](./01%20-%20Cursor%20y%20color/01%20-%20Cursor%20y%20color/main.asm)
+*  **[02 -Programacion hibrida](./02%20-Programacion%20hibrida/02%20-Programacion%20hibrida/)**
+  *  [operaciones.asm](./02%20-Programacion%20hibrida/02%20-Programacion%20hibrida/operaciones.asm)
+  *  [min.c](./02%20-Programacion%20hibrida/02%20-Programacion%20hibrida/min.c)
+*  **[03 - Deteccion USB](./03%20-%20Deteccion%20USB/03%20-%20Deteccion%20USB/)**
+  *  [main.asm](./03%20-%20Deteccion%20USB/03%20-%20Deteccion%20USB/main.asm)
+
